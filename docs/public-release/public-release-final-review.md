@@ -1,5 +1,7 @@
 # Public Release Candidate Final Review
 
+> Historical pre-launch gate: this document records the local candidate before GitHub publication. See [`github-launch-final.md`](github-launch-final.md) for the verified live-release result.
+
 ## Local Candidate Status
 
 `Domain Knowledge 0.1.0 / v0.1.0 Public Beta` is prepared as a local release candidate. It has not been published, no release Tag exists, and no Remote exists.
