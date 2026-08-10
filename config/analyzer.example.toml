@@ -1,0 +1,8 @@
+[analyzer]
+provider = "YOUR_PROVIDER"
+model = "YOUR_MODEL"
+reasoning_effort = "medium"
+prompt_version = "v0.13.2-evidence-view"
+schema_version = "0.12"
+input_policy_version = "evidence-view-v1"
+timeout_seconds = 1200

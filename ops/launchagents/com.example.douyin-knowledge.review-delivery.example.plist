@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.example.douyin-knowledge.review-delivery</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__PYTHON__</string>
+    <string>-m</string>
+    <string>app.review_delivery</string>
+    <string>--once</string>
+    <string>--config</string>
+    <string>__CONFIG__</string>
+    <string>--db</string>
+    <string>__DATABASE__</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>__PROJECT_ROOT__</string>
+  <key>StartInterval</key>
+  <integer>15</integer>
+  <key>StandardOutPath</key>
+  <string>__PROJECT_ROOT__/runtime/logs/review-delivery.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>__PROJECT_ROOT__/runtime/logs/review-delivery.err.log</string>
+</dict>
+</plist>

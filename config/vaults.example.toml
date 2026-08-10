@@ -1,0 +1,56 @@
+default_profile = "douyin_knowledge"
+
+[worker]
+enabled = false
+
+[worker.gray_mode]
+enabled = false
+allow_projection = false
+allow_vault_write = false
+max_jobs = 3
+max_runtime_minutes = 30
+
+[gray]
+enabled = false
+allowed_sender_ids = []
+
+[production_candidate]
+enabled = false
+started_at = ""
+max_samples = 30
+poll_seconds = 15
+
+[knowledge_anchors]
+enabled = false
+reviewed_registry = "./anchor-registry-reviewed.example.json"
+
+[queue]
+max_pending_jobs = 10
+max_pending_reviews = 10
+
+[notifications]
+enabled = false
+poll_seconds = 5
+max_attempts = 6
+retry_delays_seconds = [60, 300, 900, 3600, 21600, 43200]
+lease_seconds = 60
+send_timeout_seconds = 30
+allowed_sender_ids = []
+
+[watchdog]
+enabled = false
+poll_seconds = 30
+heartbeat_grace_seconds = 180
+notify_only = true
+
+[vaults.douyin_knowledge]
+root = "${HOME}/Documents/douyin-knowledge"
+mode = "default_write"
+projection_policy = "source_note_only"
+allow_automatic_write = false
+
+[vaults.personal_main]
+root = "${HOME}/Documents/personal-knowledge"
+mode = "promotion_only"
+projection_policy = "promotion_only"
+allow_automatic_write = false

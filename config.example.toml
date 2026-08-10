@@ -1,0 +1,16 @@
+schema_version = 1
+
+[paths]
+data_dir = "/path/to/your/data"
+vault_dir = "/path/to/your/vault"
+
+[provider]
+# The fixture provider runs the synthetic offline demo without credentials.
+name = "fixture"
+model = "synthetic-v1"
+credential_env = ""
+
+# To use the optional OpenAI provider, install the `openai` extra and change to:
+# name = "openai"
+# model = "YOUR_MODEL_NAME"
+# credential_env = "OPENAI_API_KEY"

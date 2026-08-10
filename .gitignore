@@ -1,0 +1,35 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+config/local.*
+cookies*
+*.pem
+*.key
+
+# Runtime and private data
+runtime/
+logs/
+backups/
+vault/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Generated and local tooling state
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.playwright/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+local/

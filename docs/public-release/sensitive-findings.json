@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "audit_round": 2,
+  "scope": ".",
+  "summary": {
+    "round_1_findings": 7,
+    "productization_findings": 2,
+    "total_findings": 9,
+    "secret_findings": 0,
+    "resolved_findings": 9,
+    "unresolved_findings": 0,
+    "needs_user_action": 0,
+    "public_safe": true
+  },
+  "findings": [
+    {
+      "category": "absolute_path",
+      "path": "app/personal_source_note.py",
+      "line_reference": "release-source constant",
+      "finding_type": "hardcoded_private_vault_path",
+      "severity": "high",
+      "status": "templated",
+      "public_safe": true,
+      "redacted_value": "<REDACTED>"
+    },
+    {
+      "category": "pii",
+      "path": "app/publish.py",
+      "line_reference": "release-source approval callout",
+      "finding_type": "hardcoded_person_attribution",
+      "severity": "high",
+      "status": "templated",
+      "public_safe": true,
+      "redacted_value": "<REDACTED>"
+    },
+    {
+      "category": "private_data",
+      "path": "app/personal_source_note.py",
+      "line_reference": "release-source OCR markers and corrections",
+      "finding_type": "sample_specific_transcript_heuristics",
+      "severity": "high",
+      "status": "removed",
+      "public_safe": true,
+      "redacted_value": "<REDACTED>"
+    },
+    {
+      "category": "private_data",
+      "path": "app/personal_source_note.py",
+      "line_reference": "release-source comparison title",
+      "finding_type": "concrete_internal_job_identifier",
+      "severity": "medium",
+      "status": "templated",
+      "public_safe": true,
+      "redacted_value": "<REDACTED>"
+    },
+    {
+      "category": "pii",
+      "path": "config/vaults.example.toml",
+      "line_reference": "release-source example path",
+      "finding_type": "personal_named_vault_path",
+      "severity": "high",
+      "status": "templated",
+      "public_safe": true,
+      "redacted_value": "<REDACTED>"
+    },
+    {
+      "category": "local_identity",
+      "path": "ops/launchagents/*.example.plist",
+      "line_reference": "Label values",
+      "finding_type": "personal_bundle_identifier",
+      "severity": "medium",
+      "status": "templated",
+      "public_safe": true,
+      "redacted_value": "<REDACTED>"
+    },
+    {
+      "category": "local_configuration",
+      "path": "config/analyzer.example.toml",
+      "line_reference": "provider and model values",
+      "finding_type": "private_environment_specific_default",
+      "severity": "medium",
+      "status": "templated",
+      "public_safe": true,
+      "redacted_value": "<REDACTED>"
+    },
+    {
+      "category": "absolute_path",
+      "path": "docs/public-release/public-architecture.md",
+      "line_reference": "productization draft independence example",
+      "finding_type": "literal_private_home_example",
+      "severity": "medium",
+      "status": "rewritten",
+      "public_safe": true,
+      "redacted_value": "<REDACTED>"
+    },
+    {
+      "category": "absolute_path",
+      "path": "tests/test_public_cli.py",
+      "line_reference": "productization draft path assertion",
+      "finding_type": "literal_private_home_test_value",
+      "severity": "medium",
+      "status": "rewritten",
+      "public_safe": true,
+      "redacted_value": "<REDACTED>"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "summary",
+    "key_points",
+    "methods",
+    "examples",
+    "numbers",
+    "entities",
+    "risks"
+  ],
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "key_points": {
+      "$ref": "#/$defs/stringArray"
+    },
+    "methods": {
+      "$ref": "#/$defs/stringArray"
+    },
+    "examples": {
+      "$ref": "#/$defs/stringArray"
+    },
+    "numbers": {
+      "$ref": "#/$defs/stringArray"
+    },
+    "entities": {
+      "$ref": "#/$defs/stringArray"
+    },
+    "risks": {
+      "$ref": "#/$defs/stringArray"
+    }
+  },
+  "$defs": {
+    "stringArray": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

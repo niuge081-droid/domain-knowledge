@@ -1,0 +1,287 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_note",
+    "knowledge_units",
+    "concepts",
+    "candidate_relations"
+  ],
+  "properties": {
+    "source_note": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "summary",
+        "core_points",
+        "limitations",
+        "uncertainties",
+        "quality_warnings"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "core_points": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidenceStatement"
+          }
+        },
+        "limitations": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "uncertainties": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "quality_warnings": {
+          "$ref": "#/$defs/stringArray"
+        }
+      }
+    },
+    "knowledge_units": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/knowledgeUnit"
+      }
+    },
+    "concepts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/concept"
+      }
+    },
+    "candidate_relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/relation"
+      }
+    }
+  },
+  "$defs": {
+    "stringArray": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidenceRefs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "attribution": {
+      "type": "string",
+      "enum": [
+        "video_statement",
+        "author_opinion",
+        "ocr_text",
+        "model_synthesis",
+        "unverified_claim",
+        "uncertain"
+      ]
+    },
+    "proposalStatus": {
+      "type": "string",
+      "const": "proposed"
+    },
+    "humanReviewStatus": {
+      "type": "string",
+      "const": "pending"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "evidenceStatement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "attribution",
+        "evidence_refs"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attribution": {
+          "$ref": "#/$defs/attribution"
+        },
+        "evidence_refs": {
+          "$ref": "#/$defs/evidenceRefs"
+        }
+      }
+    },
+    "knowledgeUnit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_id",
+        "statement",
+        "knowledge_type",
+        "attribution",
+        "evidence_refs",
+        "confidence",
+        "proposal_status",
+        "human_review_status"
+      ],
+      "properties": {
+        "candidate_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "knowledge_type": {
+          "type": "string",
+          "enum": [
+            "definition",
+            "method",
+            "step",
+            "case",
+            "opinion",
+            "principle"
+          ]
+        },
+        "attribution": {
+          "$ref": "#/$defs/attribution"
+        },
+        "evidence_refs": {
+          "$ref": "#/$defs/evidenceRefs"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "proposal_status": {
+          "$ref": "#/$defs/proposalStatus"
+        },
+        "human_review_status": {
+          "$ref": "#/$defs/humanReviewStatus"
+        }
+      }
+    },
+    "concept": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_id",
+        "name",
+        "aliases",
+        "definition",
+        "attribution",
+        "evidence_refs",
+        "confidence",
+        "proposal_status",
+        "human_review_status"
+      ],
+      "properties": {
+        "candidate_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aliases": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attribution": {
+          "$ref": "#/$defs/attribution"
+        },
+        "evidence_refs": {
+          "$ref": "#/$defs/evidenceRefs"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "proposal_status": {
+          "$ref": "#/$defs/proposalStatus"
+        },
+        "human_review_status": {
+          "$ref": "#/$defs/humanReviewStatus"
+        }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_id",
+        "subject_ref",
+        "predicate",
+        "object_ref",
+        "attribution",
+        "evidence_refs",
+        "confidence",
+        "proposal_status",
+        "human_review_status"
+      ],
+      "properties": {
+        "candidate_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subject_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "predicate": {
+          "type": "string",
+          "enum": [
+            "about",
+            "defines",
+            "supports",
+            "contradicts",
+            "refines",
+            "depends_on",
+            "causes",
+            "applies_to",
+            "example_of",
+            "part_of",
+            "requires",
+            "limited_by"
+          ]
+        },
+        "object_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attribution": {
+          "$ref": "#/$defs/attribution"
+        },
+        "evidence_refs": {
+          "$ref": "#/$defs/evidenceRefs"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "proposal_status": {
+          "$ref": "#/$defs/proposalStatus"
+        },
+        "human_review_status": {
+          "$ref": "#/$defs/humanReviewStatus"
+        }
+      }
+    }
+  }
+}

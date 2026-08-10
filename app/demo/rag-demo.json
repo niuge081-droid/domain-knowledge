@@ -1,0 +1,44 @@
+{
+  "schema_version": "public-evidence-v1",
+  "source": {
+    "title": "Synthetic RAG Retrieval Pipeline",
+    "kind": "synthetic_fixture"
+  },
+  "evidence": [
+    {
+      "type": "transcript",
+      "text": "A retrieval-augmented generation workflow first retrieves candidate passages, then reranks a smaller set, and finally supplies the strongest evidence to a generator."
+    },
+    {
+      "type": "ocr",
+      "text": "Query → BM25 candidates → Reranking → Evidence-grounded answer"
+    }
+  ],
+  "analysis": {
+    "summary": "The synthetic lesson separates broad candidate retrieval from precise reranking before grounded generation.",
+    "core_points": [
+      "BM25 can provide a fast lexical candidate set.",
+      "Reranking spends more computation on a smaller candidate set.",
+      "Retrieval-Augmented Generation should expose the selected evidence to the final generation step."
+    ],
+    "anchors": [
+      {
+        "name": "Retrieval-Augmented Generation",
+        "aliases": [
+          "RAG"
+        ],
+        "definition": "A generation pattern that grounds model output in evidence retrieved from an external corpus."
+      },
+      {
+        "name": "BM25",
+        "aliases": [],
+        "definition": "A probabilistic lexical ranking function commonly used to retrieve an initial candidate set."
+      },
+      {
+        "name": "Reranking",
+        "aliases": [],
+        "definition": "A second-stage ordering step that applies a more precise model to a smaller set of retrieved candidates."
+      }
+    ]
+  }
+}
