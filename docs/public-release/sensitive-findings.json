@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "audit_round": 2,
-  "scope": ".",
+  "audit_round": 3,
+  "scope": "working tree, committed history, and Fresh Clone A",
   "summary": {
     "round_1_findings": 7,
     "productization_findings": 2,
@@ -10,7 +10,20 @@
     "resolved_findings": 9,
     "unresolved_findings": 0,
     "needs_user_action": 0,
-    "public_safe": true
+    "public_safe": true,
+    "working_tree_unresolved": 0,
+    "git_history_unresolved": 0,
+    "fresh_clone_unresolved": 0
+  },
+  "release_candidate_gate": {
+    "date": "2026-08-10",
+    "initial_commit": "8446251b547a64b863fb50ee7e47f2a28767e196",
+    "project_scanner": "pass",
+    "gitleaks_directory": "pass",
+    "gitleaks_history": "pass",
+    "reachable_blob_scan": "pass",
+    "fresh_clone_a": "pass",
+    "unresolved_findings": 0
   },
   "findings": [
     {
