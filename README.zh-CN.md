@@ -4,7 +4,7 @@
 
 Domain Knowledge 将碎片化媒体内容整理为可阅读的 Source Note 和可复用的 Canonical Knowledge Anchors。公共核心采用本地优先设计，不依赖微信、OpenClaw、私人数据库、私人 Vault 或 Codex 登录会话。
 
-> 当前状态：本地 `v0.1.0` Public Beta Release Candidate，尚未创建 Tag、Push 或公开发布。离线合成 Demo 已验证；自动 ASR/OCR 和 URL 获取仍属于可选适配器工作。
+> 当前状态：`v0.1.0` Public Beta。本公共仓库使用 GitHub Pre-release 发布 Beta 里程碑。离线合成 Demo 已验证；自动 ASR/OCR 和 URL 获取仍属于可选适配器工作。
 
 ## 它解决的不是“再做一份摘要”
 
@@ -144,7 +144,7 @@ python tools/public_safety_scan.py --root . --output /tmp/public-safety.json
 gitleaks dir --no-banner --redact .
 ```
 
-CI 已准备 Python 3.12/3.13 测试、语法检查、包构建、CLI Smoke Test、项目定向隐私扫描和 Gitleaks。贡献说明见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
+CI 覆盖 Python 3.12/3.13 测试、语法检查、包构建、CLI Smoke Test、项目定向隐私扫描和 Gitleaks。贡献说明见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
 
 ## 当前限制
 
@@ -153,7 +153,7 @@ CI 已准备 Python 3.12/3.13 测试、语法检查、包构建、CLI Smoke Test
 - 自动 ASR 目前通过可选 `mlx-whisper` 依赖，主要面向 Apple Silicon。
 - OCR 使用 macOS 的可选 Apple Vision Adapter；不宣传跨平台 OCR。
 - Source Note 带明确审核警告，但 Public CLI 暂未提供交互式审核命令。
-- 在 GitHub Launch Review 明确批准 Remote、Tag、Push 或 Release 前，本项目保持本地 Release Candidate 状态。
+- GitHub 发布不等于发布 PyPI 包或提供二进制安装器；已验证安装路径仍为从源码安装。
 
 ## License
 

@@ -2,13 +2,16 @@
 
 ## Supported versions
 
-This project is a local `v0.1.0` Public Beta release candidate and has no supported public release yet. Security fixes currently target the working candidate only. A supported-version table will be added when the first public release is authorized.
+| Version | Supported |
+|---|---|
+| `0.1.x` Public Beta | Yes |
+| Earlier versions | No |
 
 ## Report privately
 
-After repository creation, use the repository's **Security → Report a vulnerability** flow to open a private GitHub Security Advisory.
+Use the repository's **Security → Report a vulnerability** flow to open a private GitHub Security Advisory. Private vulnerability reporting is enabled for this repository.
 
-No public security email has been selected. Until the private advisory channel exists, do not publish a vulnerability report containing sensitive evidence. The controller must choose a non-private public contact before release.
+No public security email is used. Do not publish a vulnerability report containing sensitive evidence through a public Issue, Discussion, or pull request.
 
 Never paste into a public Issue, Discussion, pull request, log, or screenshot:
 

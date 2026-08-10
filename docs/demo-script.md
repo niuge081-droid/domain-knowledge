@@ -1,6 +1,6 @@
 # Safe Demo Recording Script
 
-No screenshot, GIF, or terminal recording is included in the local release candidate. This script is the prepared source for a future recording after publication is separately authorized.
+No screenshot, GIF, or terminal recording is bundled with the Public Beta. This script remains the safe source for an optional future recording; a recording is not required to install or verify the release.
 
 ## Safety setup
 

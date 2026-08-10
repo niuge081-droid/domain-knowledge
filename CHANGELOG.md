@@ -1,8 +1,8 @@
 # Changelog
 
-All notable public-product changes will be recorded here. No public release or tag exists yet.
+All notable public-product changes are recorded here.
 
-## 0.1.0 — Public Beta Release Candidate (unreleased)
+## 0.1.0 — Public Beta
 
 ### Added
 

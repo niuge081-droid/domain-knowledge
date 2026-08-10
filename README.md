@@ -4,7 +4,7 @@
 
 Domain Knowledge converts fragmented media into readable Source Notes and reusable Canonical Knowledge Anchors. The public core is local-first, reviewable, and independent of WeChat, OpenClaw, private databases, private Vaults, and Codex login sessions.
 
-> Public status: local `v0.1.0` Public Beta release candidate. It has not been tagged, pushed, or published. The offline synthetic demo is verified; automatic ASR/OCR and URL acquisition remain optional adapter work.
+> Public status: `v0.1.0` Public Beta. This public repository uses GitHub pre-releases for beta milestones. The offline synthetic demo is verified; automatic ASR/OCR and URL acquisition remain optional adapter work.
 
 ## Why it is different
 
@@ -144,7 +144,7 @@ python tools/public_safety_scan.py --root . --output /tmp/public-safety.json
 gitleaks dir --no-banner --redact .
 ```
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md). CI is prepared for Python 3.12/3.13, syntax checks, package build, CLI smoke testing, the project-specific privacy scanner, and Gitleaks.
+See [`CONTRIBUTING.md`](CONTRIBUTING.md). CI covers Python 3.12/3.13, syntax checks, package build, CLI smoke testing, the project-specific privacy scanner, and Gitleaks.
 
 ## Current limitations
 
@@ -153,7 +153,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md). CI is prepared for Python 3.12/3.13, s
 - Automatic ASR is currently Apple Silicon-oriented through the optional `mlx-whisper` dependency.
 - OCR uses the optional Apple Vision adapter on macOS; no cross-platform OCR claim is made.
 - Human review is represented by an explicit review warning, but the public CLI does not yet implement an interactive review command.
-- The repository remains a local release candidate until an explicit GitHub launch review authorizes a remote, tag, push, or release.
+- GitHub publication does not publish a PyPI package or provide binary installers; the verified installation path remains source-based.
 
 ## License
 
